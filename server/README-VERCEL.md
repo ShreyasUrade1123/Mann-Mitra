@@ -152,7 +152,7 @@ Copy these to your Vercel dashboard:
 
 ```env
 NODE_ENV=production
-MONGO_URI=mongodb+srv://username:password@cluster.mongodb.net/database
+MONGO_URI=your_mongodb_atlas_uri_here
 JWT_SECRET=your-super-secret-jwt-key-here-minimum-32-characters-long
 JWT_EXPIRES_IN=7d
 JWT_COOKIE_EXPIRE=7
