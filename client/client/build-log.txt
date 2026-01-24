@@ -1,0 +1,206 @@
+﻿
+> vite-project@0.0.0 build
+> vite build
+
+[36mvite v7.1.7 [32mbuilding for production...[36m[39m
+transforming...
+node.exe : 
+At line:1 char:1
++ & "C:\Program Files
+\nodejs/node.exe" 
+"C:\Users\SHREYAS 
+URADE\AppData\ ...
++ ~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~
+    + CategoryInfo   
+           : NotSpe  
+  cified: (:String   
+ ) [], RemoteExce    
+ption
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
+/path-to-noise.png 
+referenced in 
+/path-to-noise.png 
+didn't resolve at 
+build time, it will 
+remain unchanged to 
+be resolved at 
+runtime
+[32mΓ£ô[39m 1538 modules transformed.
+rendering chunks...
+computing gzip size...
+[2mdist/[22m[32mregisterSW.js                        [39m[1m[2m    0.13 kB[22m[1m[22m
+[2mdist/[22m[32mindex.html                           [39m[1m[2m    1.34 kB[22m[1m[22m[2m Γöé gzip:   0.58 kB[22m
+[2mdist/[22m[32mmanifest.webmanifest                 [39m[1m[2m    1.41 kB[22m[1m[22m
+[2mdist/[22m[32massets/Illustration_10-B1yKvDK5.png  [39m[1m[2m  200.43 kB[22m[1m[22m
+[2mdist/[22m[32massets/Illustration_1-BkmG2WDU.png   [39m[1m[2m  906.54 kB[22m[1m[22m
+[2mdist/[22m[32massets/illustration_6-Cp5Tez_g.png   [39m[1m[2m  980.59 kB[22m[1m[22m
+[2mdist/[22m[32massets/Illustration_2-XrgNCCAj.png   [39m[1m[2m1,045.99 kB[22m[1m[22m
+[2mdist/[22m[32massets/illustration-C4L_Y1cL.png     [39m[1m[2m6,193.79 kB[22m[1m[22m
+[2mdist/[22m[35massets/index-29xlR6-B.css            [39m[1m[2m   70.57 kB[22m[1m[22m[2m Γöé gzip:  12.02 kB[22m
+[2mdist/[22m[36massets/charts-D-FnfoZj.js            [39m[1m[2m    2.58 kB[22m[1m[22m[2m Γöé gzip:   0.97 kB[22m[2m Γöé map:     5.79 kB[22m
+[2mdist/[22m[36massets/vendor-gH-7aFTg.js            [39m[1m[2m   11.87 kB[22m[1m[22m[2m Γöé gzip:   4.24 kB[22m[2m Γöé map:    42.09 kB[22m
+[2mdist/[22m[36massets/router-DzERbCe4.js            [39m[1m[2m   33.47 kB[22m[1m[22m[2m Γöé gzip:  12.42 kB[22m[2m Γöé map:   397.86 kB[22m
+[2mdist/[22m[36massets/i18n-aOq8RZlZ.js              [39m[1m[2m   46.18 kB[22m[1m[22m[2m Γöé gzip:  15.08 kB[22m[2m Γöé map:   155.35 kB[22m
+[2mdist/[22m[36massets/utils-B-3Kb1F0.js             [39m[1m[2m   60.13 kB[22m[1m[22m[2m Γöé gzip:  21.40 kB[22m[2m Γöé map:   269.50 kB[22m
+[2mdist/[22m[36massets/motion-BcClA4jt.js            [39m[1m[2m  116.25 kB[22m[1m[22m[2m Γöé gzip:  38.55 kB[22m[2m Γöé map:   638.02 kB[22m
+[2mdist/[22m[36massets/index-BTp9O6n9.js             [39m[1m[33m  741.44 kB[39m[22m[2m Γöé gzip: 192.83 kB[22m[2m Γöé map: 3,935.38 kB[22m
+[33m
+(!) Some chunks are 
+larger than 500 kB 
+after minification. 
+Consider:
+- Using dynamic 
+import() to 
+code-split the 
+application
+- Use build.rollupOpt
+ions.output.manualChu
+nks to improve 
+chunking: https://rol
+lupjs.org/configurati
+on-options/#output-ma
+nualchunks
+- Adjust chunk size 
+limit for this 
+warning via build.chu
+nkSizeWarningLimit.[
+39m
+[32mΓ£ô built in 4.13s[39m
+[baseline-browser-map
+ping] The data in 
+this module is over 
+two months old.  To 
+ensure accurate 
+Baseline data, 
+please update: `npm 
+i baseline-browser-ma
+pping@latest -D`
+[31merror during 
+build:
+Error: 
+  Configure "workbox.
+maximumFileSizeToCach
+eInBytes" to change 
+the limit: the 
+default value is 2 
+MiB.
+  Check https://vite-
+pwa-org.netlify.app/g
+uide/faq.html#missing
+-assets-from-sw-preca
+che-manifest for 
+more information.
+  Assets exceeding 
+the limit:
+  - assets/illustrati
+on-C4L_Y1cL.png is 
+6.19 MB, and won't 
+be precached.
+  - assets/index-BTp9
+O6n9.js.map is 3.94 
+MB, and won't be 
+precached.
+
+    at 
+logWorkboxResult (fil
+e:///C:/Users/SHREYAS
+%20URADE/Desktop/Proj
+ect%20Folder/MentalSp
+ace/SIH-25092-main/cl
+ient/client/node_modu
+les/vite-plugin-pwa/d
+ist/chunk-G4TAN34B.js
+:44:13)
+    at generateServic
+eWorker (file:///C:/U
+sers/SHREYAS%20URADE/
+Desktop/Project%20Fol
+der/MentalSpace/SIH-2
+5092-main/client/clie
+nt/node_modules/vite-
+plugin-pwa/dist/index
+.js:209:3)
+    at async 
+_generateSW (file:///
+C:/Users/SHREYAS%20UR
+ADE/Desktop/Project%2
+0Folder/MentalSpace/S
+IH-25092-main/client/
+client/node_modules/v
+ite-plugin-pwa/dist/i
+ndex.js:234:5)
+    at async 
+Object.handler (file:
+///C:/Users/SHREYAS%2
+0URADE/Desktop/Projec
+t%20Folder/MentalSpac
+e/SIH-25092-main/clie
+nt/client/node_module
+s/vite-plugin-pwa/dis
+t/index.js:425:13)
+    at async PluginDr
+iver.hookParallel (fi
+le:///C:/Users/SHREYA
+S%20URADE/Desktop/Pro
+ject%20Folder/MentalS
+pace/SIH-25092-main/c
+lient/client/node_mod
+ules/rollup/dist/es/s
+hared/node-entry.js:2
+2329:17)
+    at async 
+Object.close (file://
+/C:/Users/SHREYAS%20U
+RADE/Desktop/Project%
+20Folder/MentalSpace/
+SIH-25092-main/client
+/client/node_modules/
+rollup/dist/es/shared
+/node-entry.js:23346:
+13)
+    at async 
+buildEnvironment (fil
+e:///C:/Users/SHREYAS
+%20URADE/Desktop/Proj
+ect%20Folder/MentalSp
+ace/SIH-25092-main/cl
+ient/client/node_modu
+les/vite/dist/node/ch
+unks/dep-Bm2ujbhY.js:
+33874:15)
+    at async 
+Object.build (file://
+/C:/Users/SHREYAS%20U
+RADE/Desktop/Project%
+20Folder/MentalSpace/
+SIH-25092-main/client
+/client/node_modules/
+vite/dist/node/chunks
+/dep-Bm2ujbhY.js:3422
+0:19)
+    at async 
+Object.buildApp (file
+:///C:/Users/SHREYAS%
+20URADE/Desktop/Proje
+ct%20Folder/MentalSpa
+ce/SIH-25092-main/cli
+ent/client/node_modul
+es/vite/dist/node/chu
+nks/dep-Bm2ujbhY.js:3
+4217:153)
+    at async 
+CAC.<anonymous> (file
+:///C:/Users/SHREYAS%
+20URADE/Desktop/Proje
+ct%20Folder/MentalSpa
+ce/SIH-25092-main/cli
+ent/client/node_modul
+es/vite/dist/node/cli
+.js:641:3)[39m
+
