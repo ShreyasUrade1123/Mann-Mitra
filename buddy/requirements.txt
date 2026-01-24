@@ -3,6 +3,7 @@ uvicorn[standard]
 websockets
 elevenlabs
 openai
-sounddevice
+openai
+numpy
 numpy
 python-dotenv
